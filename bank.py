@@ -1,0 +1,5 @@
+print("Welcome to ABC Bank")
+print("1.check Balance")
+print("2.Deposit money")
+print("3.Withdraw money")
+print("4.Exit")
